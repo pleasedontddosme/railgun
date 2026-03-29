@@ -38,7 +38,7 @@ A modern, dark-themed desktop GUI for [John the Ripper](https://www.openwall.com
 ### Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/railgun.git
+git clone https://github.com/pleasedontddosme/railgun.git
 cd railgun
 npm install
 ```
